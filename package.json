@@ -1,7 +1,7 @@
 {
   "name": "video-player",
   "version": "0.1.0",
-  "homepage": "https://mohsende.github.io/video-player",
+  "homepage": "https://misansen.github.io/video-player",
   "private": true,
   "dependencies": {
     "@flowplayer/react-flowplayer": "^1.2.3",
